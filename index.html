@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aiviraljobs.com | Comienza en 3 pasos</title>
+  <title>Aiviraljobs | Comienza en 3 pasos</title>
 
   <style>
     /* ===== ESTILOS GENERALES ===== */
@@ -23,6 +23,50 @@
     }
     img {
       max-width: 100%;
+    }
+
+    /* ===== BOTÓN FLOTANTE WHATSAPP ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 800;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.45);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      animation: whatsappPulse 1.8s infinite;
+    }
+    .whatsapp-float:hover {
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+    }
+    .whatsapp-float .wa-icon {
+      font-size: 24px;
+      line-height: 1;
+    }
+    .whatsapp-float .wa-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .whatsapp-float .wa-text small {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+    @keyframes whatsappPulse {
+      0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(37,211,102,0.55); }
+      70%  { transform: scale(1.04); box-shadow: 0 0 0 18px rgba(37,211,102,0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37,211,102,0); }
     }
 
     /* ===== PORTADA ===== */
@@ -359,6 +403,15 @@
       .benefit-grid {
         grid-template-columns: 1fr 1fr;
       }
+      .whatsapp-float {
+        bottom: 18px;
+        right: 18px;
+        padding: 12px 18px;
+        font-size: 14px;
+      }
+      .whatsapp-float .wa-icon {
+        font-size: 20px;
+      }
     }
     @media (max-width: 540px) {
       .hero h1 {
@@ -391,11 +444,57 @@
       .cta-box h2 {
         font-size: 38px;
       }
+      .whatsapp-float {
+        bottom: 14px;
+        right: 14px;
+        padding: 10px 14px;
+        font-size: 13px;
+        gap: 6px;
+      }
+      .whatsapp-float .wa-icon {
+        font-size: 18px;
+      }
+      .whatsapp-float .wa-text small {
+        font-size: 10px;
+      }
     }
   </style>
 </head>
 
 <body>
+
+  <!-- ===== BOTÓN FLOTANTE WHATSAPP ===== -->
+  <a href="https://wa.me/13232850508?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n"
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Ayuda con la suscripción">
+    <span class="wa-icon">💬</span>
+    <span class="wa-text">
+      <small>Ayuda con la suscripción?</small>
+      <strong>Click Aquí</strong>
+    </span>
+  </a>
+
+  <!-- ===== BANNER CLICKEABLE AL INICIO ===== -->
+  <a href="https://aiviraljoin.vercel.app"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Quiero aprender más">
+    <img
+      src="https://raw.githubusercontent.com/emprendedr/aiviraljoin/main/07186DD4-3890-4823-A546-3BC0E71B6BB8.png"
+      alt="Aprende a generar ingresos desde casa"
+      style="
+        display:block;
+        width:100%;
+        max-width:900px;
+        height:auto;
+        margin:auto;
+        border-radius:18px;
+        cursor:pointer;
+      "
+    >
+  </a>
 
   <!-- ===== PORTADA ===== -->
   <header class="hero">
@@ -403,13 +502,15 @@
       <img
         class="logo"
         src="https://raw.githubusercontent.com/emprendedr/pasoapaso/refs/heads/main/46EF7E14-7ECC-43AE-9397-2B8A89F64FA3.png"
-        alt="Logo de Aiviraljobs.com"
+        alt="Logo de Aiviraljobs"
       />
     </div>
     <div class="hero-badge">SISTEMA SENCILLO DE 3 PASOS</div>
     <h1>Comienza con <span>Riqueza Paso a Paso</span></h1>
     <p>
-      Si buscas ganar dinero extra desde casa o quieres aumentar tus ingresos de forma automatizada, sigue estos 3 pasos sencillos y descubre una manera práctica de ganar mientras aprendes.
+      ¿Y si pudieras convertir el tiempo que pasas en redes sociales en una nueva fuente de ingresos?<br><br>
+      Descubre cómo combinar Inteligencia Artificial, redes sociales y automatización para construir algo desde casa, incluso si estás comenzando desde cero.<br><br>
+      Sigue estos 3 sencillos pasos y descubre cómo empezar mientras aprendes.
     </p>
     <a href="#pasos" class="main-button">▶ Ver los 3 pasos</a>
   </header>
@@ -436,7 +537,7 @@
           <div class="video-wrapper">
             <iframe
               id="player1"
-              src="https://www.youtube.com/embed/A-2gWD-KK7w?enablejsapi=1&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&controls=1&disablekb=1"
+              src="https://www.youtube.com/embed/TRQ9HXVQxNw?enablejsapi=1&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&controls=1&disablekb=1"
               title="Presentación"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -476,7 +577,7 @@
         <div class="number">3</div>
         <div>
           <span class="step-label">Tercer paso</span>
-          <h3>Comparte y comienza a desarrollar tu proyecto</h3>
+          <h3>Si quieres Facturar con íA y redes Sociales, necesitas espacio</h3>
           <p>
             Aprende a utilizar tu contenido, tu enlace personal,
             las páginas de captura y las herramientas de seguimiento.
@@ -484,8 +585,8 @@
           <div class="video-wrapper">
             <iframe
               id="player3"
-              src="https://www.youtube.com/embed/kQfDKQtxKfI?enablejsapi=1&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&controls=1&disablekb=1"
-              title="Cómo compartir"
+              src="https://www.youtube.com/embed/NII9g_hgOKw?enablejsapi=1&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&controls=1&disablekb=1"
+              title="Si quieres Facturar con íA y redes Sociales, necesitas espacio"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
@@ -534,7 +635,7 @@
       <h2>Tu camino hacia la monetización comienza aquí</h2>
       <div class="arrow-sticker" aria-hidden="true">👇</div>
       <a
-        href="https://wealthstepbystep.net/soar/signup.asp?EH0508"
+        href="https://wealthstepbystep.net/soar/signup.asp?SE7060"
         class="main-button"
         target="_blank"
         rel="noopener noreferrer"
@@ -549,7 +650,7 @@
 
   <!-- ===== FOOTER ===== -->
   <footer>
-    <p>© 2026 Aiviraljobs.com. Todos los derechos reservados.</p>
+    <p>© 2026 Aiviraljobs. Todos los derechos reservados.</p>
     <p class="disclaimer">
       Los resultados pueden variar y dependen del esfuerzo, la experiencia,
       las habilidades y las acciones de cada persona. No se garantizan ingresos
